@@ -13,6 +13,7 @@
   --正文颜色: #c0c5ca;
   --专题标记-原创: rgb(76, 179, 160);
   --专题标记-转载: orange;
+  --专题标记-AI辅助: #48e;
   --表身区-奇数行背景色: #234;
   --章节区位置-高度: 0px;
   --章节区位置-偏移-top: 0px;
@@ -1118,6 +1119,10 @@ body:has(.图像对话框[open], #收藏栏[open], .技术栈对话框[open]) .�
   color: var(--专题标记-转载);
 }
 
+.专题[AI辅助] .专题-标记 {
+  color: var(--专题标记-AI辅助);
+}
+
 .专题[未完成] {
   filter: brightness(35%);
 }
@@ -1312,7 +1317,8 @@ body:has(.图像对话框[open], #收藏栏[open], .技术栈对话框[open]) .�
 }
 
 .原创,
-.转载 {
+.转载,
+.AI辅助 {
   font-size: 14px;
   letter-spacing: normal;
   padding: 3px 10px;
@@ -1331,6 +1337,16 @@ body:has(.图像对话框[open], #收藏栏[open], .技术栈对话框[open]) .�
 .转载 {
   background-color: orange;
   color: #222;
+}
+
+.AI辅助 {
+  background-color: #248;
+  color: #ddd;
+  font-family: "Google Sans Code", "JetBrains Mono", Consolas, "Noto Sans SC", 微软雅黑, sans-serif;
+}
+
+.AI辅助 > .行内专业名词 {
+  color: lightskyblue;
 }
 
 .简介信息 {
