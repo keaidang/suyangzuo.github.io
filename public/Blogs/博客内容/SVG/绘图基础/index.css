@@ -39,10 +39,23 @@
 }
 
 .画布SVG代码 code {
-  font-size: 13px !important;
+  font-size: 14px !important;
   line-height: 1.5;
   white-space: pre;
   font-family: "JetBrains Mono", "Google Sans Code", Consolas, "MiSans", "Noto Sans SC", 微软雅黑, sans-serif;
+}
+
+#codeBox {
+  font-family: "JetBrains Mono", "Google Sans Code", Consolas, "MiSans", "Noto Sans SC", 微软雅黑, sans-serif;
+}
+
+#codeBox code {
+  font-family: inherit;
+}
+
+.画布SVG代码 .code-number,
+#codeBox .code-number {
+  font-family: "Google Sans Code", Consolas, "JetBrains Mono", "MiSans", "Noto Sans SC", 微软雅黑, sans-serif;
 }
 
 .画布SVG代码 .token.tag {
@@ -57,12 +70,68 @@
   color: #79c0ff;
 }
 
+.画布SVG代码 .token.path-command {
+  color: #ffa657;
+}
+
+.画布SVG代码 .token.path-comma {
+  color: #8c8c8c;
+}
+
+.画布SVG代码 .token.path-hash {
+  color: #15ac15;
+}
+
+.画布SVG代码 .token.path-quote {
+  color: #c48;
+}
+
+.画布SVG代码 .token.attr-equals {
+  color: #789;
+}
+
 .画布SVG代码 .token.punctuation {
   color: #8b949e;
 }
 
 .画布SVG代码 .token.comment {
   color: #6e7681;
+}
+
+.tok-tag {
+  color: #4fc3f7;
+}
+
+.tok-attr {
+  color: #c792ea;
+}
+
+.tok-eq {
+  color: #789;
+}
+
+.tok-str {
+  color: #c3e88d;
+}
+
+.tok-path-command {
+  color: #ffa657;
+}
+
+.tok-path-comma {
+  color: #8c8c8c;
+}
+
+.tok-hash {
+  color: #15ac15;
+}
+
+.tok-quote {
+  color: #c48;
+}
+
+.tok-comment {
+  color: #7a7a7e;
 }
 
 figure[data-desc*="绘制"] {
